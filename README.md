@@ -18,4 +18,10 @@ v0.0.3 makes the last troubleshooting step a plain notice to the installer, with
 the reader leave the always-on programs as they are instead of asking the installer first, and uses neutral example
 device names. The plan for this version is in [docs/plans/261205-v003](docs/plans/261205-v003/).
 
+## Contributing
+
+Development happens in the maintainers' canonical repository; this GitHub repository is a mirror of it and is
+not edited directly. Issues and pull requests are welcome here: the maintainers apply an accepted pull request
+in the canonical repository, and the change then appears here through the mirror.
+
 Published by Ranode (Junghan Yun). Feedback: tex02@naver.com
